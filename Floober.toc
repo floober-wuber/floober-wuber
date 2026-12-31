@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Floober
+## IconTexture: Interface\AddOns\Floober\Media\icon.tga
+## Version: 1.2.0
+## X-License: GPL-3.0
+## SavedVariablesPerCharacter: FlooberDB
+## description: Teleport service for a private realm, compatible with Wuber.
+Core.lua
+Channel.lua
+Announce.lua
+Raid.lua
+Drivers.lua
+Incoming.lua
+Widgets.lua
+Window.lua
+Floober.lua
