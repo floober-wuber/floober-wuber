@@ -5,4 +5,12 @@
 ## X-License: GPL-3.0
 ## SavedVariablesPerCharacter: FlooberDB
 ## description: Teleport service for a private realm, compatible with Wuber.
+Core.lua
+Channel.lua
+Announce.lua
+Raid.lua
+Drivers.lua
+Incoming.lua
+Widgets.lua
+Window.lua
 Floober.lua
